@@ -1,0 +1,15 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+target/
+build/
+.gradle/
+.project
+.classpath
+.settings/
+*.log
+local.properties
+.DS_Store
